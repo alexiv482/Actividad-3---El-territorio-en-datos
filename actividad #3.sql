@@ -25,7 +25,3 @@ ALTER TABLE ciudad
 ADD COLUMN poblacion_estimada INT UNSIGNED NULL
 CHECK (poblacion_estimada >= 0);
 
--- Paso común C2 (otra instrucción independiente)
-ALTER TABLE ciudad
-ADD COLUMN superficie_km2 DECIMAL(10,2) NULL
-CHECK (superficie_km2 > 0);

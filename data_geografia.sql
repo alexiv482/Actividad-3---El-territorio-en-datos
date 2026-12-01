@@ -1,3 +1,4 @@
+
 -- BASE DE DATOS GEOGRAFICA - MySQL 8.0+ | UTF-8
 -- Pais: catalogo ISO 3166-1 (incluye territorios); departamento: CO/PE/EC; ciudad: CO solamente.
 -- Para incorporar los 1.122 municipios de Colombia ejecutar despues 02_municipios_colombia.sql
